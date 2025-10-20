@@ -1,8 +1,9 @@
 #Header1
 ##Table of contents
 
-1.[Tasks](#Task)
-2.[Create a table](#Creat a table)
+1.[Tasks](#Task)<br>
+2.[Create a table](#Creat-a-table)<br>
+2.1.[Create a link](#Create-link-and-e"-"mail-link)
 
 
 # Tasks
@@ -15,12 +16,19 @@ To complete this task follow the steps:
 4. Add the rest of the rows
 
 
- |**Col1**|**Col2**|**Col3**|
-  ... | ... | ...
- |text 1|text 2|text 3|
- |text 21|text 22|
+| Data1 | Data2 | Data3 |
+|----------|----------|----------|
+| Row 1    | text1     | text2    |
+| Row 2    |   | text4   |
+
+
 
 ## Create link and e-mail link
 
-[Department of CST ](https://kst.tugab.bg)
+[Department of CST ](https://kst.tugab.bg)<br>
 [test e-mail](mailto:test@test.com)
+
+
+#Image
+
+[]
