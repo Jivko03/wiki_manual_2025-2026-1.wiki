@@ -1,10 +1,10 @@
 # Header1
 ## Table of contents
 
-1.[Tasks](#Task)<br>
-1.2.[Create a table](#Creat-a-table)<br>
-1.3.[Create a link](#Create)<br>
-2.[Insert images](#Insert-images-and-text)
+1.[Tasks](#task)<br>
+1.1.[Create a Table](#creat-a-table)<br>
+1.2.[Create link and e-mail link](#create-link-and-email-link)<br>
+2.[Image](#Insert-images-and-text)
 
 
 
