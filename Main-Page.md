@@ -3,7 +3,7 @@
 
 1.[Tasks](#Task)<br>
 1.2.[Create a table](#Creat-a-table)<br>
-1.3.[Create a link](#Create-e-mail.link)<br>
+1.3.[Create a link](#Create)<br>
 2.[Insert images](#Insert-images-and-text)
 
 
@@ -38,6 +38,5 @@ To complete this task follow the steps:
 
 # Youtube Video
 <div>
-<br>
 <a href="https://www.youtube.com/watch?v=sJD-tAMk9N0&pp=ygUNdHVnYWIgcG9kY2FzdA%3D%3D"><image src="https://i.ytimg.com/vi/sJD-tAMk9N0/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCCI_8Il8jnOaG9nL2289VEEcTGIg" width=500" height="300"></a>
 </div>
