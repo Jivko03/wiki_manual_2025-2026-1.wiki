@@ -1,5 +1,5 @@
-#Header1
-##Table of contents
+# Header1
+## Table of contents
 
 1.[Tasks](#Task)<br>
 2.[Create a table](#Creat-a-table)<br>
@@ -29,6 +29,6 @@ To complete this task follow the steps:
 [test e-mail](mailto:test@test.com)
 
 
-#Image
+# Image
 
-[]
+![Image](https://github.com/Jivko03/wiki_manual_2025-2026-1/blob/main/image.jpg)
