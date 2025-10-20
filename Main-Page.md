@@ -32,3 +32,4 @@ To complete this task follow the steps:
 # Image
 
 ![Image](https://github.com/Jivko03/wiki_manual_2025-2026-1/blob/main/image.jpg)
+[My_text_file.txt](https://github.com/Jivko03/wiki_manual_2025-2026-1/blob/main/My_text_file.txt)
