@@ -38,6 +38,6 @@ To complete this task follow the steps:
 
 # Youtube Video
 <div>
-<image src="https://i.ytimg.com/vi/sJD-tAMk9N0/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCCI_8Il8jnOaG9nL2289VEEcTGIg" width=500" height="300"><br>
-<a href="https://www.youtube.com/watch?v=sJD-tAMk9N0&pp=ygUNdHVnYWIgcG9kY2FzdA%3D%3D">Link to video</a>
+<br>
+<a href="https://www.youtube.com/watch?v=sJD-tAMk9N0&pp=ygUNdHVnYWIgcG9kY2FzdA%3D%3D"><image src="https://i.ytimg.com/vi/sJD-tAMk9N0/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCCI_8Il8jnOaG9nL2289VEEcTGIg" width=500" height="300"></a>
 </div>
